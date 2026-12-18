@@ -8,7 +8,7 @@ With event radius one, the set contains the metric with roots $(-2.4,0.2,1,1.2)$
 
 [Proof and references](PROOF.md) · [Verifier](certify_pc3934.py) · [Preparation record](AI_TRAJECTORY.md)
 
-This is not a solution of unconditional nonlinear stability. The argument does not exclude growing modes, classify stationary perturbations or reconstruct Einstein solutions.
+This is not a solution of unconditional nonlinear stability. The argument does not exclude growing modes, classify stationary perturbations or reconstruct Einstein solutions. Relative to the recent preprint by J. S. Padhi (*Gravitational mode stability and the nonlinear stability of Kerr–de Sitter black holes in the full subextremal range*, Zenodo, `doi:10.5281/zenodo.24146363`, 11 November 2026), which announces full-range spin-$\pm 2$ mode stability using a partially computer-assisted argument, this repository provides a self-contained, elementary, non-computer-assisted two-sided current exclusion of the residual strict real superradiant band on an explicit finite-spin open region together with a direct physical-to-Heun radial/angular bridge.
 
 ## Reproduce
 
